@@ -1,0 +1,94 @@
+{
+  "expo": {
+    "name": "AbotSari",
+    "slug": "abotsari",
+    "scheme": "abotsari",
+    "version": "0.1.0",
+    "orientation": "default",
+    "userInterfaceStyle": "light",
+    "icon": "./assets/app-icon.png",
+    "runtimeVersion": { "policy": "appVersion" },
+    "updates": {
+      "url": "https://u.expo.dev/ab0d0839-bd91-4d2a-ad19-6d3a68df9f70"
+    },
+    "ios": {
+      "bundleIdentifier": "com.abotsari.app",
+      "supportsTablet": false
+    },
+    "android": {
+      "package": "com.abotsari.app",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#FBF6EF"
+      },
+      "predictiveBackGestureEnabled": false,
+      "googleServicesFile": "./google-services.json"
+    },
+    "plugins": [
+      [
+        "expo-dev-client",
+        {
+          "toolsButton": false
+        }
+      ],
+      "@maplibre/maplibre-react-native",
+      [
+        "expo-location",
+        {
+          "locationWhenInUsePermission": "Allow AbotSari to use your location to show nearby pickup stores, or to pin your own store.",
+          "isIosBackgroundLocationEnabled": false,
+          "isAndroidBackgroundLocationEnabled": false,
+          "isAndroidForegroundServiceEnabled": false
+        }
+      ],
+      "expo-router",
+      "expo-localization",
+      "expo-secure-store",
+      [
+        "expo-splash-screen",
+        {
+          "backgroundColor": "#FBF6EF",
+          "image": "./assets/abotsari-logo-mobile.png",
+          "imageWidth": 120,
+          "resizeMode": "contain"
+        }
+      ],
+      "@react-native-community/datetimepicker",
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Choose a photo for a payment proof or a store document.",
+          "cameraPermission": "Scan pickup and booking QR codes, and take photos of your store documents.",
+          "microphonePermission": false
+        }
+      ],
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Scan pickup and booking QR codes, and take photos of your store documents.",
+          "microphonePermission": false,
+          "recordAudioAndroid": false,
+          "barcodeScannerEnabled": true
+        }
+      ],
+      [
+        "expo-notifications",
+        {
+          "icon": "./assets/notification-icon.png",
+          "color": "#00685A",
+          "defaultChannel": "default"
+        }
+      ],
+      "expo-web-browser"
+    ],
+    "experiments": {
+      "typedRoutes": true,
+      "reactCompiler": true
+    },
+    "extra": {
+      "eas": {
+        "projectId": "ab0d0839-bd91-4d2a-ad19-6d3a68df9f70"
+      }
+    }
+  }
+}

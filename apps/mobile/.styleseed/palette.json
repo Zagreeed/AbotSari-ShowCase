@@ -1,0 +1,189 @@
+{
+  "schemaVersion": 1,
+  "generator": {
+    "name": "StyleSeed Palette Engine",
+    "version": "1.0.0",
+    "colorSpace": "OKLCH",
+    "targetGamut": "sRGB"
+  },
+  "input": {
+    "keyColor": "#126E65",
+    "mode": "light",
+    "character": "calm",
+    "harmony": "adjacent",
+    "temperature": "warm"
+  },
+  "normalizedKey": {
+    "hex": "#126E65",
+    "oklch": {
+      "l": 0.4862,
+      "c": 0.081,
+      "h": 184.65
+    }
+  },
+  "decisions": {
+    "character": "Calm character controls lightness/chroma before hue harmony.",
+    "accent": {
+      "hue": 252.65,
+      "offset": 68,
+      "method": "adjacent",
+      "avoidsStatusCollisionBy": 104.65
+    },
+    "primaryAdjustedForContrast": false,
+    "accentAdjustedForContrast": false,
+    "allocation": {
+      "dominant": "60% canvas and surfaces",
+      "secondary": "30% chrome, type, and supporting structure",
+      "accent": "10% primary/accent emphasis combined"
+    }
+  },
+  "ramps": {
+    "primary": {
+      "50": "#E5FFFB",
+      "100": "#C4F7EF",
+      "200": "#AEE4DC",
+      "300": "#91CBC2",
+      "400": "#6DACA3",
+      "500": "#4C9188",
+      "600": "#317A71",
+      "700": "#1C625A",
+      "800": "#004841",
+      "900": "#002E29",
+      "950": "#001613"
+    },
+    "accent": {
+      "50": "#F4F9FF",
+      "100": "#DEEDFF",
+      "200": "#BCDBFF",
+      "300": "#9EC1EA",
+      "400": "#7CA2CD",
+      "500": "#5F86B3",
+      "600": "#486E9B",
+      "700": "#34577F",
+      "800": "#1F3F62",
+      "900": "#0A2746",
+      "950": "#001229"
+    }
+  },
+  "roles": {
+    "background": "#F8F2ED",
+    "surface": "#FFFCF9",
+    "chrome": "#E7E0D9",
+    "foreground": "#0D0B09",
+    "mutedForeground": "#534F4C",
+    "chromeForeground": "#0D0B09",
+    "border": "#C1B9B1",
+    "primary": "#1D6B63",
+    "primaryForeground": "#FEFBF9",
+    "accent": "#39608C",
+    "accentForeground": "#FEFBF9",
+    "focus": "#0060A6",
+    "success": "#006425",
+    "successForeground": "#FEFBF9",
+    "warning": "#6E4B00",
+    "warningForeground": "#FEFBF9",
+    "danger": "#902824",
+    "dangerForeground": "#FEFBF9"
+  },
+  "contrast": [
+    {
+      "foreground": "foreground",
+      "background": "background",
+      "ratio": 17.7,
+      "minimum": 4.5,
+      "pass": true
+    },
+    {
+      "foreground": "mutedForeground",
+      "background": "background",
+      "ratio": 7.3,
+      "minimum": 4.5,
+      "pass": true
+    },
+    {
+      "foreground": "foreground",
+      "background": "surface",
+      "ratio": 19.22,
+      "minimum": 4.5,
+      "pass": true
+    },
+    {
+      "foreground": "chromeForeground",
+      "background": "chrome",
+      "ratio": 15.03,
+      "minimum": 4.5,
+      "pass": true
+    },
+    {
+      "foreground": "primaryForeground",
+      "background": "primary",
+      "ratio": 6.11,
+      "minimum": 4.5,
+      "pass": true
+    },
+    {
+      "foreground": "accentForeground",
+      "background": "accent",
+      "ratio": 6.32,
+      "minimum": 4.5,
+      "pass": true
+    },
+    {
+      "foreground": "successForeground",
+      "background": "success",
+      "ratio": 7.15,
+      "minimum": 4.5,
+      "pass": true
+    },
+    {
+      "foreground": "warningForeground",
+      "background": "warning",
+      "ratio": 7.63,
+      "minimum": 4.5,
+      "pass": true
+    },
+    {
+      "foreground": "dangerForeground",
+      "background": "danger",
+      "ratio": 8.1,
+      "minimum": 4.5,
+      "pass": true
+    },
+    {
+      "foreground": "focus",
+      "background": "background",
+      "ratio": 5.87,
+      "minimum": 3,
+      "pass": true
+    },
+    {
+      "foreground": "focus",
+      "background": "surface",
+      "ratio": 6.37,
+      "minimum": 3,
+      "pass": true
+    }
+  ],
+  "valid": true,
+  "assetBrief": {
+    "anchors": [
+      "#F8F2ED",
+      "#1D6B63",
+      "#39608C"
+    ],
+    "hierarchy": "background dominant; primary identifies the product/action; accent is rare supporting emphasis",
+    "avoid": [
+      "equal-area competing accents",
+      "rainbow category decoration",
+      "text baked into generated imagery"
+    ]
+  },
+  "reasoning": [
+    "Character is chosen before harmony: lightness and chroma drive perceived calm or intensity more reliably than hue geometry alone.",
+    "The key hue is preserved while chroma is reduced to the sRGB gamut boundary instead of clipping RGB channels.",
+    "The adjacent accent candidate is scored for separation from the key and reserved success, warning, and danger hues.",
+    "Reference colors are mapped through semantic roles; components should never consume raw ramp values directly.",
+    "Every text, action, status, and focus pair is checked after generation; failing fills are moved in lightness while preserving hue identity."
+  ],
+  "css": ":root {\n  --ss-background: #F8F2ED;\n  --ss-surface: #FFFCF9;\n  --ss-chrome: #E7E0D9;\n  --ss-foreground: #0D0B09;\n  --ss-muted-foreground: #534F4C;\n  --ss-chrome-foreground: #0D0B09;\n  --ss-border: #C1B9B1;\n  --ss-primary: #1D6B63;\n  --ss-primary-foreground: #FEFBF9;\n  --ss-accent: #39608C;\n  --ss-accent-foreground: #FEFBF9;\n  --ss-focus: #0060A6;\n  --ss-success: #006425;\n  --ss-success-foreground: #FEFBF9;\n  --ss-warning: #6E4B00;\n  --ss-warning-foreground: #FEFBF9;\n  --ss-danger: #902824;\n  --ss-danger-foreground: #FEFBF9;\n  --ss-primary-50: #E5FFFB;\n  --ss-primary-100: #C4F7EF;\n  --ss-primary-200: #AEE4DC;\n  --ss-primary-300: #91CBC2;\n  --ss-primary-400: #6DACA3;\n  --ss-primary-500: #4C9188;\n  --ss-primary-600: #317A71;\n  --ss-primary-700: #1C625A;\n  --ss-primary-800: #004841;\n  --ss-primary-900: #002E29;\n  --ss-primary-950: #001613;\n  --ss-accent-50: #F4F9FF;\n  --ss-accent-100: #DEEDFF;\n  --ss-accent-200: #BCDBFF;\n  --ss-accent-300: #9EC1EA;\n  --ss-accent-400: #7CA2CD;\n  --ss-accent-500: #5F86B3;\n  --ss-accent-600: #486E9B;\n  --ss-accent-700: #34577F;\n  --ss-accent-800: #1F3F62;\n  --ss-accent-900: #0A2746;\n  --ss-accent-950: #001229;\n}"
+}

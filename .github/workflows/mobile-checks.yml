@@ -1,0 +1,38 @@
+# The mobile app had no CI at all: typecheck, lint, formatting and 47 Jest suites ran only when
+# someone typed the command. text-fits.test.ts is the file that decides whether a string fits the
+# column it is drawn in, so "only when someone remembers" is how a broken word reaches a phone.
+name: mobile-checks
+
+on:
+  push:
+    paths:
+      - 'apps/mobile/**'
+      - '.github/workflows/mobile-checks.yml'
+  pull_request:
+    paths:
+      - 'apps/mobile/**'
+      - '.github/workflows/mobile-checks.yml'
+
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: apps/mobile
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+          cache-dependency-path: apps/mobile/package-lock.json
+      - run: npm ci
+      # The app reads this at build time and the checks fail without it. It is not a secret:
+      # nothing here reaches a network.
+      - run: echo "EXPO_PUBLIC_API_BASE_URL=http://127.0.0.1:8080/api/v1" >> .env.local
+      - run: npm run typecheck
+      - run: npm run lint
+      - run: npm run format:check
+      - run: npm run text:check
+      - run: npm run api:check
+      - run: npm test -- --runInBand --ci

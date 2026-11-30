@@ -1,0 +1,23 @@
+# Secrets and local state never go into the image; Render passes env vars at runtime.
+.env
+.env.*
+vendor
+node_modules
+tests
+*.md
+.phpunit.cache
+.phpunit.result.cache
+public/hot
+public/storage
+database/*.sqlite*
+
+# Local dev caches list dev-only packages (boost, pail) that the image doesn't install.
+bootstrap/cache/*.php
+
+storage/logs/*
+storage/pail
+storage/framework/cache/data/*
+storage/framework/sessions/*
+storage/framework/views/*
+storage/app/private/*
+storage/app/public/*

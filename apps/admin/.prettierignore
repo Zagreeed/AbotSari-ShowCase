@@ -1,0 +1,9 @@
+dist
+node_modules
+src/generated/api.ts
+src/routeTree.gen.ts
+public/geo
+DESIGN.md
+KNOWN-PROBLEMS.md
+TECH-STACK.md
+package-lock.json

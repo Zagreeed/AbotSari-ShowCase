@@ -1,0 +1,7 @@
+.expo
+.styleseed
+dist
+node_modules
+src/generated/api.ts
+DESIGN_SYSTEM.md
+FRONTEND_UI_AGENT_GUIDE.md

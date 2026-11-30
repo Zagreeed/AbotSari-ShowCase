@@ -1,0 +1,14 @@
+# FrankenPHP (Caddy) for the API. With SERVER_NAME set to a hostname (the sslip.io address on
+# AWS), Caddy gets and renews the HTTPS certificate itself and redirects http to https.
+# Certificates live in /data (a Docker volume), so restarts never request new ones.
+{
+	# Required: also lets Caddy fall back from Let's Encrypt to ZeroSSL if sslip.io hits rate limits.
+	email {$ACME_EMAIL}
+	frankenphp
+}
+
+{$SERVER_NAME} {
+	root * /app/public
+	encode zstd gzip
+	php_server
+}

@@ -1,0 +1,38 @@
+# Environment files
+**/.env
+**/.env.*
+!**/.env.example
+
+# PHP
+**/vendor/
+**/storage/logs/
+**/bootstrap/cache/*.php
+apps/backend/database/cloudinary-phase4-*.sqlite
+apps/backend/storage/app/private/cloudinary-phase4/
+
+# JavaScript / Expo
+**/node_modules/
+**/.expo/
+**/dist/
+**/coverage/
+**/android/
+**/ios/
+
+# Graphify outputs are reproducible
+graphify-out/
+graph.json
+knowledge/_generated/graphify/
+
+# Local Obsidian settings
+knowledge/.obsidian/
+/.obsidian/
+
+# OS and editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+
+.tmp
+design
