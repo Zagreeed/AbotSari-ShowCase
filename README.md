@@ -25,15 +25,15 @@ Shoppers book a nearby store and collect their parcel there. Store owners receiv
 
 ## Screenshots
 
-| Shopper: find a pickup store | Shopper: pay for a booking | Store owner: parcel history |
-|:---:|:---:|:---:|
-| <img src="docs/screenshots/discovery.png" width="240"> | <img src="docs/screenshots/payment.png" width="240"> | <img src="docs/screenshots/store-owner.png" width="240"> |
+| Store owner: home | Store owner: parcels | Shopper: bookings | Shopper: alerts |
+|:---:|:---:|:---:|:---:|
+| <img src="docs/screenshots/owner-home.png" width="200" alt="Store owner home: today's counter and parcel shelf"> | <img src="docs/screenshots/owner-parcels.png" width="200" alt="Store owner parcels in progress"> | <img src="docs/screenshots/shopper-bookings.png" width="200" alt="Shopper active bookings with claim QR"> | <img src="docs/screenshots/shopper-alerts.png" width="200" alt="Shopper notifications"> |
 
-**Admin console: network analytics**
+**Admin console: network overview**
 
-<img src="docs/screenshots/admin.png" alt="Admin analytics dashboard">
+<img src="docs/screenshots/admin-overview.png" alt="Admin overview dashboard">
 
-<sub>Captured from development builds using demo data. Store names, people and figures are not real.</sub>
+<sub>Rendered from the project's design prototypes, which the current app implements, using demo data. Store names, people and figures are not real.</sub>
 
 ## At a glance
 
