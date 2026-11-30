@@ -25,9 +25,9 @@ Shoppers book a nearby store and collect their parcel there. Store owners receiv
 
 ## Screenshots
 
-| Store owner: home | Store owner: parcels | Shopper: bookings | Shopper: alerts |
+| Shopper: home | Shopper: bookings | Store owner: home | Store owner: parcels |
 |:---:|:---:|:---:|:---:|
-| <img src="docs/screenshots/owner-home.png" width="200" alt="Store owner home: today's counter and parcel shelf"> | <img src="docs/screenshots/owner-parcels.png" width="200" alt="Store owner parcels in progress"> | <img src="docs/screenshots/shopper-bookings.png" width="200" alt="Shopper active bookings with claim QR"> | <img src="docs/screenshots/shopper-alerts.png" width="200" alt="Shopper notifications"> |
+| <img src="docs/screenshots/shopper-home.png" width="200" alt="Shopper home: map of nearby pickup stores"> | <img src="docs/screenshots/shopper-bookings.png" width="200" alt="Shopper active bookings with claim QR"> | <img src="docs/screenshots/owner-home.png" width="200" alt="Store owner home: today's counter and parcel shelf"> | <img src="docs/screenshots/owner-parcels.png" width="200" alt="Store owner parcels in progress"> |
 
 **Admin console: network overview**
 
