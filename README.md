@@ -49,21 +49,21 @@ Shoppers book a nearby store and collect their parcel there. Store owners receiv
 
 ```mermaid
 flowchart LR
-    subgraph Clients
+    subgraph Clients["Clients"]
         M["Mobile app<br/>Expo · React Native<br/>TanStack Query · Zustand"]
         A["Admin console<br/>React · Vite"]
     end
     C[["contracts/openapi.json<br/>generated, typed clients"]]
-    subgraph AWS EC2 · Docker Compose
+    subgraph AWS["AWS EC2 · Docker Compose"]
         W["web<br/>Laravel 13 API · FrankenPHP (HTTPS)"]
         Q["queue worker"]
         S["scheduler"]
         DB[("MySQL 8.4")]
     end
-    M -- "Sanctum bearer token" --> W
-    A -- "Sanctum bearer token" --> W
-    C -. "types" .-> M
-    C -. "types" .-> A
+    M -->|Sanctum bearer token| W
+    A -->|Sanctum bearer token| W
+    C -.->|types| M
+    C -.->|types| A
     W --> DB
     Q --> DB
     S --> DB
